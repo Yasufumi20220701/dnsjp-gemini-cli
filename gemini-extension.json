@@ -1,0 +1,16 @@
+{
+  "name": "dnsjp",
+  "version": "0.2.0",
+  "mcpServers": {
+    "dnsjp": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/server/index.cjs"
+      ],
+      "env": {
+        "DNSJP_API_KEY": "${DNSJP_API_KEY}",
+        "DNSJP_DOMAINS": "${DNSJP_DOMAINS}"
+      }
+    }
+  }
+}
